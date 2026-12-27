@@ -9,4 +9,4 @@
 // Reference: https://github.com/SigmaHQ/sigma/blob/master/rules/windows/process_creation/proc_creation_win_susp_ms_appinstaller_download.yml
 
 DeviceProcessEvents
-| where (ProcessCommandLine contains "ms-appinstaller://" and ProcessCommandLine contains "source=") and ProcessCommandLine contains "http"
+| where ProcessCommandLine contains "ms-appinstaller://?source=" and ProcessCommandLine contains "http"
